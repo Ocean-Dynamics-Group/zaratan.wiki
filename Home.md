@@ -3,7 +3,19 @@
 The starting point for the Zaratan docs is here [https://hpcc.umd.edu/](https://hpcc.umd.edu/). The upper red panel has lots of links with useful stuff. This will be better organized later, but for now, here are some useful bits and pieces of knowledge.
 
 
+
+
+
 ## Storage space and where to run stuff
+
+- The `home` directory is for basic login files, etc., and [**it isn't meant to run code from**](https://hpcc.umd.edu/hpcc/help/storage.html#home). It has a soft quota of 10G and hard limit of 20G which isn't much.
+- `~/scratch` is a symbolic link to `/scratch/zt1/project/wenegrat-prj/user/youruser/` and that's on he high performance file system. **This is what you should use to run jobs out of**. The quota for `scratch` is shared among all users of the `/scratch/zt1/project/wenegrat-prj/` project, and we can use `scratch_quota` to check the usage. (The result I'm getting is around 100 GB, which doesn't seem like a lot of space...)
+- `~/SHELL` is a staging or medium-term storage area with 1 TB quota. Apparently it's only available on compute nodes, so we cannot use for job I/O.
+- We can the allocation for the group using `sbalance`. At the moment of writing I'm showing we have 50 kSU (but I'm not sure how much is 1 kSU...)
+
+
+
+
 
 
 ## Submitting jobs
@@ -24,6 +36,11 @@ cd /lustre/payerle
 ```
 
 You can learn more about request specific resources [here](https://hpcc.umd.edu/hpcc/help/jobs.html#features) and about GPUs [here](https://hpcc.umd.edu/hpcc/help/jobs.html#gpu).
+
+
+
+
+
 
 
 ## Modules
