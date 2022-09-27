@@ -20,7 +20,7 @@ The starting point for the Zaratan docs is here [https://hpcc.umd.edu/](https://
 
 ## Submitting jobs
 
-Zaratan uses the [Slurm scheduler](https://slurm.schedmd.com/) for jobs (which is different from the NCAR HPC, which uses PBS). Some examples of scripts can be found [here](https://hpcc.umd.edu/hpcc/help/examples.html).
+Zaratan uses the [Slurm scheduler](https://slurm.schedmd.com/) for jobs (which is different from the NCAR HPC, which uses PBS; a script to convert from one to the other can be found [here](https://github.com/NIH-HPC/pbs2slurm)). Some examples of scripts can be found [here](https://hpcc.umd.edu/hpcc/help/examples.html).
 
 For example, to request a single A100 GPU for 15 minutes you can use
 
